@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0c0f14"/>
+  <path d="M6 22 Q10 14 26 13 L26 21 Q18 23 14 21 Q10 23 6 22Z" fill="#22c55e"/>
+  <text x="16" y="13" fill="#22c55e" font-size="9" font-weight="800" text-anchor="middle" font-family="system-ui,sans-serif">RR</text>
+</svg>
